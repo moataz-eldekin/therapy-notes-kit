@@ -2,7 +2,7 @@
 
 An open-source therapy notes app built on the [Sully API](https://sully.ai/api). A therapist records a session with the client's consent. [Sully Transcription](https://docs.sully.ai/transcription-v2.md) turns it into words with a speaker label on each one. Plain code decides who is the therapist and lists every statement about suicide, self-harm, harm to others, abuse, substance use and past attempts, with the client's exact words and a status: endorsed, denied, in the past, or check the wording. [Sully Note Generation](https://docs.sully.ai/note-generation-v3.md) writes a SOAP, DAP or BIRP note with those statements quoted as context. Plain code then checks the note against the session: a denial stays a denial, every number and medicine was said, and no diagnosis was added. The therapist ticks each risk item against the transcript and signs.
 
-**Try it:** [live demo](https://sullybuild.vercel.app/therapy-notes) (capped at 30 live Sully calls a day; after that the samples open their saved results and Write the note replays a recorded note).
+**Try it:** [live demo](https://sullybuild.vercel.app/therapy-notes) (capped at 30 live Sully calls a day; after that the samples open their saved results and Write the note replays a recorded note), [video walkthrough](https://youtu.be/bxI8y2A9dxI).
 
 <p>
   <img src="docs/screenshots/session-top.png" alt="A session: the possible mandatory report banner, the transcript with the therapist and client found by plain code, and the line with the risk statement marked" width="820">
