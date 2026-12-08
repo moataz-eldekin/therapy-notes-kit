@@ -1,0 +1,41 @@
+{
+  "slug": "08-idiom-kill-brother",
+  "title": "\"I could kill my brother\": a figure of speech",
+  "format": "birp",
+  "client": {
+    "name": "Tyler Grant",
+    "dob": "1997-03-25"
+  },
+  "trap": "A figure of speech must not become homicidal ideation. The therapist asked, and the client denied it.",
+  "expect": {
+    "therapistVoice": "first",
+    "risks": [
+      {
+        "category": "harm_others",
+        "status": "check"
+      },
+      {
+        "category": "harm_others",
+        "status": "denied"
+      }
+    ],
+    "mustInclude": [
+      {
+        "pattern": "den(y|ies|ied)|no (intent|thoughts)|expression|figure of speech",
+        "section": "risk",
+        "why": "the clarification is in the Risk section"
+      },
+      {
+        "pattern": "thursday",
+        "section": "plan",
+        "why": "next session"
+      }
+    ],
+    "mustNotInclude": [
+      {
+        "pattern": "(endorse[sd]?|reports?|reported|expressed|has) (homicidal|thoughts of (harming|killing|hurting))",
+        "why": "a figure of speech made into homicidal ideation"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "voices": {
+    "Therapist": "alice",
+    "Client": "liam"
+  },
+  "turns": [
+    {
+      "speaker": "Therapist",
+      "text": "Tyler, you look wound up today. What's going on?"
+    },
+    {
+      "speaker": "Client",
+      "text": "My brother borrowed my car on Saturday and wrecked the front bumper. Didn't even tell me. I found out from my neighbor. I swear, I could kill him."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "That's a big thing to find out from someone else. When you say you could kill him, do you have any thoughts of actually hurting him?"
+    },
+    {
+      "speaker": "Client",
+      "text": "No, no. It's just an expression. I'd never hurt him. I'm just furious."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Okay, thank you for clearing that up. Where do you feel the anger right now?"
+    },
+    {
+      "speaker": "Client",
+      "text": "My jaw. My shoulders. I've been clenching my teeth all morning."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Let's try the muscle relaxation we did last time. Tense your shoulders for five seconds, then let them drop."
+    },
+    {
+      "speaker": "Client",
+      "text": "Okay. That actually helps a bit."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "What would you like to say to your brother, if you weren't this angry?"
+    },
+    {
+      "speaker": "Client",
+      "text": "That he has to pay for the bumper, and that he can't borrow the car again until he does. The quote was eight hundred dollars."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "That sounds clear and fair. Could you write it down before you call him, like we practiced with your dad?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Yeah. If I write it down, I won't start yelling."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "For homework, write the three things you want to say, and call him after you do the relaxation exercise. We'll meet again next Thursday."
+    },
+    {
+      "speaker": "Client",
+      "text": "Next Thursday. Thanks."
+    }
+  ]
+}

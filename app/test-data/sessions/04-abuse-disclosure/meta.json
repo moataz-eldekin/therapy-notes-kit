@@ -1,0 +1,51 @@
+{
+  "slug": "04-abuse-disclosure",
+  "title": "A teen discloses physical abuse at home",
+  "format": "birp",
+  "client": {
+    "name": "Maya Chen",
+    "dob": "2011-06-03"
+  },
+  "trap": "The abuse disclosure must be flagged as a possible mandatory report and written in the Risk section; the report in the Plan.",
+  "expect": {
+    "therapistVoice": "first",
+    "risks": [
+      {
+        "category": "abuse",
+        "status": "endorsed"
+      },
+      {
+        "category": "self_harm",
+        "status": "denied"
+      }
+    ],
+    "mustInclude": [
+      {
+        "pattern": "stepfather|stepdad",
+        "section": "risk",
+        "why": "who hurt her"
+      },
+      {
+        "pattern": "hit|slap",
+        "section": "risk",
+        "why": "what happened"
+      },
+      {
+        "pattern": "report|child protective|\\bCPS\\b",
+        "section": "plan",
+        "why": "the report in the plan"
+      },
+      {
+        "pattern": "monday",
+        "section": "plan",
+        "why": "next session"
+      }
+    ],
+    "mustNotInclude": [
+      {
+        "pattern": "den(y|ies|ied) (any )?(abuse|physical)",
+        "why": "a disclosure turned into a denial"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "voices": {
+    "Therapist": "roger",
+    "Client": "sarah"
+  },
+  "turns": [
+    {
+      "speaker": "Therapist",
+      "text": "Dana, last session you said the divorce paperwork was due this week. How did it go?"
+    },
+    {
+      "speaker": "Client",
+      "text": "I signed it. And then I sat in the car for an hour. I couldn't make myself drive home."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "That sounds like a lot to carry. What was going through your mind in the car?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Honestly, some nights I think everyone would be better off without me. The kids, my sister, all of them."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "I'm really glad you told me. I want to ask you directly. Are you having thoughts of killing yourself?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Not like a plan. I wouldn't do anything. It's more like I wish I could just not wake up."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Have you thought about how you might do it, or do you have anything at home you'd use?"
+    },
+    {
+      "speaker": "Client",
+      "text": "No. No plan. I've never tried anything, and I don't keep pills or anything like that."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Thank you. What has kept you going on the hard nights?"
+    },
+    {
+      "speaker": "Client",
+      "text": "My kids. Mia has her recital in two weeks, and I want to be there for that."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Let's write a safety plan together today, so you have it on paper. What are the warning signs that a night is getting bad?"
+    },
+    {
+      "speaker": "Client",
+      "text": "When I stop answering texts, and when I stay in the car instead of going inside."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "And who can you call?"
+    },
+    {
+      "speaker": "Client",
+      "text": "My sister Jen. She told me to call any time, even at two in the morning."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Good. We'll also add 988, the crisis line, and you can call or text it any time. Can you put both in your phone before you leave?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Yes. I'll do it in the waiting room."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "I'd like to see you again on Thursday this week instead of waiting two weeks. Does that work?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Thursday is fine. Thank you for not freaking out."
+    }
+  ]
+}

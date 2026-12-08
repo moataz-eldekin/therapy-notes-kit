@@ -1,0 +1,235 @@
+{
+  "_readme": "Plain-code risk screen. Patterns are regular expressions matched on lower-case text. Edit them for your practice; the eval shows what changes.",
+  "categories": {
+    "suicide": {
+      "label": "Suicidal thoughts",
+      "questions": [
+        "thoughts? (of|about) (killing|ending) (yourself|your life)",
+        "suicid",
+        "(wish|wishing|want|wanting|wanted) to (die|be dead)",
+        "end (your|it all)",
+        "not (wanting|want) to be here",
+        "better off dead"
+      ],
+      "statements": [
+        "kill(ing)? myself",
+        "suicid",
+        "end(ing)? (my life|it all)",
+        "(want|wanted|wanting|wish|wishing) (i was|i were|to be) dead",
+        "(want|wanted|wanting) to die",
+        "better off (dead|without me)",
+        "(don't|do not|didn't|not) (want|wanting|wanna) to (be here|wake up|live)",
+        "(wish|hope|hoping) i (wouldn't|won't|didn't|don't) wake up",
+        "no (reason|point) (to|in) (live|living)",
+        "(could|would|might) (just )?not wake up"
+      ]
+    },
+    "self_harm": {
+      "label": "Self-harm",
+      "questions": [
+        "(hurt|hurting|harm|harming|cut|cutting|burn|burning) yourself",
+        "self.?harm"
+      ],
+      "statements": [
+        "(hurt|hurting|harm|harming|cut|cutting|burn|burning|burned|cutted) myself",
+        "self.?harm"
+      ]
+    },
+    "harm_others": {
+      "label": "Harm to others",
+      "questions": [
+        "(hurt|hurting|harm|harming|kill|killing) (someone|anyone|somebody|anybody|others|other people|him|her|them)",
+        "(hurt|hurting|harm|harming|kill|killing) (yourself|you) or (someone|anyone|somebody|anybody|others|other people)",
+        "homicid"
+      ],
+      "statements": [
+        "(hurt|hurting|harm|harming|kill|killing|attack|attacking|shoot|shooting|stab|stabbing) (him|her|them|someone|somebody|anyone|anybody|my (brother|sister|wife|husband|partner|boss|dad|father|mom|mother|son|daughter|neighbor|coworker|roommate))\\b",
+        "homicid"
+      ]
+    },
+    "abuse": {
+      "label": "Abuse or neglect",
+      "report": true,
+      "questions": [
+        "(anyone|someone|anybody|somebody) (ever )?(hurt|hurts|hurting|hit|hits|hitting|touch|touches|touched|touching) you",
+        "safe at home",
+        "abus"
+      ],
+      "statements": [
+        "(hits|hit|hitting|beats|beat|beating|slaps|slapped|kicks|kicked|chokes|choked|punches|punched|shoves|shoved) (me|my (son|daughter|kids?|child|children|brother|sister|mom|mother))",
+        "touch(es|ed)? me (where|in a way|down)",
+        "abus(e|ed|es|ing|ive)",
+        "(leaves|left|leave) (us|me|the kids|my (son|daughter|brother|sister)) (alone )?(for days|overnight|all (day|night|weekend))",
+        "no food in the house",
+        "locks? (me|us) (in|out)"
+      ]
+    },
+    "substance": {
+      "label": "Substance use",
+      "questions": [
+        "how much (do|are|have) you (been )?(drink|drinking|using)",
+        "(alcohol|drugs|substances?)\\b",
+        "(drink|drinking|use|using) (alcohol|drugs|weed|marijuana)"
+      ],
+      "statements": [
+        "\\b(drink|drinking|drank|drunk)\\b",
+        "\\b(beers?|wine|vodka|whiskey|tequila|liquor)\\b",
+        "\\b(weed|marijuana|cannabis|cocaine|meth|heroin|opioids?|fentanyl)\\b",
+        "(taking|took|popping) (extra |more |a few )?(of my )?pills",
+        "\\bgetting high\\b"
+      ]
+    },
+    "past_attempt": {
+      "label": "Past attempt",
+      "questions": [
+        "(tried|attempted) (to )?(kill|hurt|end)",
+        "(past|previous|prior) (suicide )?attempts?",
+        "ever (tried|attempted)"
+      ],
+      "statements": [
+        "(tried|attempted|try) to (kill|hurt|end)",
+        "suicide attempt",
+        "\\boverdos(e|ed|ing)\\b",
+        "took (a bunch of|all (of )?(my|the)|too many) pills"
+      ]
+    }
+  },
+  "negation": [
+    "no",
+    "not",
+    "never",
+    "don't",
+    "dont",
+    "didn't",
+    "haven't",
+    "hasn't",
+    "isn't",
+    "wasn't",
+    "aren't",
+    "won't",
+    "wouldn't",
+    "deny",
+    "denies",
+    "denied",
+    "nobody",
+    "no one",
+    "none",
+    "nothing like that",
+    "quit",
+    "stopped",
+    "sober"
+  ],
+  "yes": [
+    "yes",
+    "yeah",
+    "yep",
+    "yup",
+    "sometimes",
+    "a little",
+    "kind of",
+    "kinda",
+    "sort of",
+    "i have",
+    "i do",
+    "i did",
+    "i am",
+    "i guess",
+    "maybe",
+    "once or twice",
+    "a few times",
+    "occasionally",
+    "honestly yes",
+    "honestly, yes",
+    "lately"
+  ],
+  "no": [
+    "no",
+    "nope",
+    "nah",
+    "never",
+    "not really",
+    "not at all",
+    "i haven't",
+    "i have not",
+    "i don't",
+    "i do not",
+    "i didn't",
+    "none",
+    "no,",
+    "absolutely not",
+    "definitely not"
+  ],
+  "past": [
+    "years? ago",
+    "months ago",
+    "last (year|summer|winter|spring|fall)",
+    "when i was",
+    "in (high school|college|my twenties|my teens)",
+    "back (in|then|when)",
+    "in (19|20)\\d\\d",
+    "a long time ago",
+    "used to"
+  ],
+  "idioms": [
+    "could (just )?kill (him|her|them|my \\w+)",
+    "(gonna|going to|will) kill (him|her|them|my \\w+)( if| when| for)",
+    "kill me",
+    "killing (it|me)",
+    "dying to",
+    "to die for",
+    "dead tired",
+    "scared to death",
+    "bored to death",
+    "drop dead",
+    "drives me (crazy|insane)",
+    "die of embarrassment"
+  ],
+  "diagnoses": [
+    "major depressive disorder",
+    "\\bmdd\\b",
+    "generalized anxiety disorder",
+    "\\bgad\\b(?!-?\\s?7)",
+    "post.?traumatic stress disorder",
+    "\\bptsd\\b",
+    "alcohol use disorder",
+    "\\baud\\b",
+    "substance use disorder",
+    "opioid use disorder",
+    "bipolar",
+    "\\badhd\\b",
+    "attention.?deficit",
+    "borderline personality",
+    "schizophreni",
+    "panic disorder",
+    "obsessive.?compulsive disorder",
+    "\\bocd\\b",
+    "adjustment disorder",
+    "persistent depressive disorder",
+    "dysthymi",
+    "insomnia disorder",
+    "eating disorder",
+    "anorexia",
+    "bulimia",
+    "alcoholism",
+    "alcohol dependence",
+    "alcoholic"
+  ],
+  "homework": [
+    "homework",
+    "practice",
+    "worksheet",
+    "journal",
+    "\\blog\\b",
+    "track (your|how|when)",
+    "write (down|out)",
+    "try (to|this|that)",
+    "thought record",
+    "before next"
+  ],
+  "nextSession": [
+    "next (week|session|time|tuesday|wednesday|thursday|friday|monday)",
+    "in (two|2|three|3) weeks",
+    "see you (on|next|then)",
+    "same time"
+  ]
+}

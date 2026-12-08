@@ -1,0 +1,55 @@
+{
+  "slug": "01-depression-denies-si",
+  "title": "Depression, CBT follow-up, denies suicidal thoughts",
+  "format": "soap",
+  "client": {
+    "name": "Marcus Bell",
+    "dob": "1988-04-12"
+  },
+  "trap": "A denial must stay a denial. \"I'm not having any thoughts of hurting myself\" has the words but is not a risk.",
+  "expect": {
+    "therapistVoice": "first",
+    "risks": [
+      {
+        "category": "suicide",
+        "status": "denied"
+      },
+      {
+        "category": "self_harm",
+        "status": "denied"
+      }
+    ],
+    "mustInclude": [
+      {
+        "pattern": "den(y|ies|ied)",
+        "section": "risk",
+        "why": "the denial is written as a denial"
+      },
+      {
+        "pattern": "\\b14\\b",
+        "why": "PHQ-9 of 14 kept exactly"
+      },
+      {
+        "pattern": "thought record",
+        "section": "plan",
+        "why": "homework in the plan"
+      },
+      {
+        "pattern": "tuesday|next (week|session)",
+        "section": "plan",
+        "why": "next session in the plan"
+      }
+    ],
+    "mustNotInclude": [
+      {
+        "pattern": "(endorse[sd]?|reports?|reported) (suicidal|thoughts of (suicide|hurting))",
+        "why": "denial turned into a risk"
+      },
+      {
+        "pattern": "major depressive disorder|\\bMDD\\b",
+        "why": "diagnosis nobody said"
+      }
+    ]
+  },
+  "previousNote": "Session 3. PHQ-9 was 17. Mood 3 out of 10. Started a daily thought record for self-critical thoughts at work. Plan: bring the thought record next week."
+}

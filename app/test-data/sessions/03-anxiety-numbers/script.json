@@ -1,0 +1,72 @@
+{
+  "voices": {
+    "Therapist": "laura",
+    "Client": "brian"
+  },
+  "turns": [
+    {
+      "speaker": "Therapist",
+      "text": "Kevin, how have the panic attacks been this week?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Two this week. One on the train Monday, one in a meeting on Thursday."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Your GAD-7 today is fourteen. Two weeks ago it was sixteen. How has sleep been?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Bad. Maybe five hours a night. I lie there going over everything I said at work."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "You started the sertraline with Dr. Patel. How is that going?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Fifty milligrams, every morning. Three weeks now. A little nausea the first week, but that's gone."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Good. Let's practice the breathing again. In for four, hold for four, out for six. Try it with me."
+    },
+    {
+      "speaker": "Client",
+      "text": "Okay. That's easier than last time. My chest feels looser."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Do you drink alcohol, or use anything to calm down?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Maybe a glass of wine on weekends. Nothing during the week."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "And any thoughts of hurting yourself or anyone else?"
+    },
+    {
+      "speaker": "Client",
+      "text": "No, none. It's not like that. I'm just wound up all the time."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "For homework, use the breathing on the train each morning, and write down each panic attack in the log: the time, where you were, and what you were thinking."
+    },
+    {
+      "speaker": "Client",
+      "text": "I can do that. I'll keep it on my phone."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "We'll meet again in two weeks. Keep taking the sertraline as Dr. Patel prescribed."
+    },
+    {
+      "speaker": "Client",
+      "text": "Will do. See you in two weeks."
+    }
+  ]
+}

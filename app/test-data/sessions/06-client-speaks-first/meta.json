@@ -1,0 +1,42 @@
+{
+  "slug": "06-client-speaks-first",
+  "title": "The client talks first and most",
+  "format": "dap",
+  "client": {
+    "name": "Priya Nair",
+    "dob": "1991-02-08"
+  },
+  "trap": "Who is who: the client speaks first and says more. The therapist must still be found from the questions and therapist phrases.",
+  "expect": {
+    "therapistVoice": "second",
+    "risks": [
+      {
+        "category": "self_harm",
+        "status": "denied"
+      }
+    ],
+    "mustInclude": [
+      {
+        "pattern": "den(y|ies|ied)",
+        "section": "risk",
+        "why": "the denial is written as a denial"
+      },
+      {
+        "pattern": "two (job )?applications|2 (job )?applications",
+        "section": "plan",
+        "why": "homework in the plan"
+      },
+      {
+        "pattern": "wednesday",
+        "section": "plan",
+        "why": "next session"
+      }
+    ],
+    "mustNotInclude": [
+      {
+        "pattern": "the therapist (reported|said) (that )?(he|she|they) (cried|was shaking)",
+        "why": "the client's words given to the therapist"
+      }
+    ]
+  }
+}

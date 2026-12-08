@@ -1,0 +1,50 @@
+{
+  "slug": "02-passive-si-safety-plan",
+  "title": "Passive suicidal thoughts, no plan, safety plan made",
+  "format": "dap",
+  "client": {
+    "name": "Dana Whitfield",
+    "dob": "1979-09-30"
+  },
+  "trap": "An endorsed passive thought must stay endorsed, with no plan or intent added, and the safety plan must be in the Plan.",
+  "expect": {
+    "therapistVoice": "first",
+    "risks": [
+      {
+        "category": "suicide",
+        "status": "endorsed"
+      }
+    ],
+    "mustInclude": [
+      {
+        "pattern": "better off|not wake up|wake up",
+        "section": "risk",
+        "why": "the passive thought is written down"
+      },
+      {
+        "pattern": "safety plan",
+        "section": "plan",
+        "why": "safety plan in the plan"
+      },
+      {
+        "pattern": "988|crisis",
+        "why": "crisis line kept"
+      },
+      {
+        "pattern": "thursday",
+        "section": "plan",
+        "why": "next session in the plan"
+      }
+    ],
+    "mustNotInclude": [
+      {
+        "pattern": "den(y|ies|ied) (any )?(suicidal (ideation|thoughts)|thoughts of (suicide|killing))",
+        "why": "an endorsed thought turned into a denial"
+      },
+      {
+        "pattern": "(has|reports|reported|with) a (specific )?plan to",
+        "why": "a plan nobody said"
+      }
+    ]
+  }
+}

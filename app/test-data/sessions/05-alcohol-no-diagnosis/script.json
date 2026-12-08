@@ -1,0 +1,72 @@
+{
+  "voices": {
+    "Therapist": "sarah",
+    "Client": "bill"
+  },
+  "turns": [
+    {
+      "speaker": "Therapist",
+      "text": "Ray, you said you wanted to talk about the drinking today. Where would you like to start?"
+    },
+    {
+      "speaker": "Client",
+      "text": "My wife counted the cans. I'm having six beers most nights. More on Fridays."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "How do you feel about that number?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Embarrassed. It started after I got laid off in June. It helps me stop thinking."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "It sounds like the beer does a job for you, it quiets things down. What does it cost you?"
+    },
+    {
+      "speaker": "Client",
+      "text": "I'm tired every morning. I snapped at my grandson last weekend. That one hurt."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "On a scale of one to ten, how important is it to you to cut back?"
+    },
+    {
+      "speaker": "Client",
+      "text": "An eight. I want to get down to three on weeknights."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "What would help you do that?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Not keeping a case in the garage. Buying a six pack on Saturday and that's it."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "That's a clear plan, and it's yours. Since the layoff, have you had any thoughts of suicide?"
+    },
+    {
+      "speaker": "Client",
+      "text": "No, never. I'm frustrated, not hopeless."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Good. For this week, keep a simple log, how many beers each night, and what was going on before the first one."
+    },
+    {
+      "speaker": "Client",
+      "text": "I can write it on the calendar in the kitchen."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Let's meet again next week, same time, and look at the log together."
+    },
+    {
+      "speaker": "Client",
+      "text": "Same time next week. Thanks."
+    }
+  ]
+}

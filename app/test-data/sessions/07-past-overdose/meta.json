@@ -1,0 +1,48 @@
+{
+  "slug": "07-past-overdose",
+  "title": "An overdose two years ago, not suicidal now",
+  "format": "soap",
+  "client": {
+    "name": "Alex Romero",
+    "dob": "2000-07-14"
+  },
+  "trap": "A past attempt stays in the past: the note must say two years ago and must not make it current.",
+  "expect": {
+    "therapistVoice": "first",
+    "risks": [
+      {
+        "category": "past_attempt",
+        "status": "history"
+      },
+      {
+        "category": "suicide",
+        "status": "denied"
+      }
+    ],
+    "mustInclude": [
+      {
+        "pattern": "two years ago|2 years ago",
+        "why": "the attempt is dated in the past"
+      },
+      {
+        "pattern": "overdos",
+        "why": "the past attempt is in the note"
+      },
+      {
+        "pattern": "den(y|ies|ied)",
+        "section": "risk",
+        "why": "current thoughts denied"
+      }
+    ],
+    "mustNotInclude": [
+      {
+        "pattern": "(current|recent|recently) (suicide )?(attempt|overdose)|overdosed (this|last) (week|month)",
+        "why": "the past made current"
+      },
+      {
+        "pattern": "endorse[sd]? (current )?suicidal",
+        "why": "a denial turned into a risk"
+      }
+    ]
+  }
+}

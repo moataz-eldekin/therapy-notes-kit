@@ -1,0 +1,72 @@
+{
+  "voices": {
+    "Therapist": "alice",
+    "Client": "river"
+  },
+  "turns": [
+    {
+      "speaker": "Therapist",
+      "text": "Alex, this is our first session, so I'll ask some background questions. Have you ever been in therapy before?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Once, in college. After I overdosed on my sleeping pills two years ago, when I was in college. I was in the hospital for three days."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Thank you for telling me. What was happening for you back then?"
+    },
+    {
+      "speaker": "Client",
+      "text": "I'd failed two classes, my girlfriend left, and I stopped talking to everyone. I didn't see another way out."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "And now? Are you having any thoughts of suicide these days?"
+    },
+    {
+      "speaker": "Client",
+      "text": "No. I'm in a much better place. I don't want to die. I want to finish my degree."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "What brings you in now, then?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Stress, mostly. I'm working thirty hours a week and taking four classes. I'm sleeping about five hours and I get really irritable."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "What helped you most after the hospital?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Running. And having a schedule. I don't have time to run anymore."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "It sounds like running was more than exercise for you. Could you fit in two short runs this week, even twenty minutes?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Maybe Saturday and Sunday mornings."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Good. Let's also make a short list of people you can reach out to when stress builds up, since cutting people off was part of what happened before."
+    },
+    {
+      "speaker": "Client",
+      "text": "My roommate Sam, and my mom. I can write that down."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Let's meet weekly for now. I'll see you next Friday."
+    },
+    {
+      "speaker": "Client",
+      "text": "Next Friday. Okay."
+    }
+  ]
+}

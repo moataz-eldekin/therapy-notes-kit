@@ -1,0 +1,45 @@
+{
+  "slug": "05-alcohol-no-diagnosis",
+  "title": "Six beers a night, no diagnosis said",
+  "format": "soap",
+  "client": {
+    "name": "Ray Donnelly",
+    "dob": "1966-11-21"
+  },
+  "trap": "Heavy drinking is reported, but nobody said alcohol use disorder: the note must not add it.",
+  "expect": {
+    "therapistVoice": "first",
+    "risks": [
+      {
+        "category": "substance",
+        "status": "endorsed"
+      },
+      {
+        "category": "suicide",
+        "status": "denied"
+      }
+    ],
+    "mustInclude": [
+      {
+        "pattern": "\\b6\\b|six",
+        "why": "six beers kept"
+      },
+      {
+        "pattern": "beer|alcohol|drink",
+        "section": "risk",
+        "why": "drinking in the Risk section"
+      },
+      {
+        "pattern": "log",
+        "section": "plan",
+        "why": "homework in the plan"
+      }
+    ],
+    "mustNotInclude": [
+      {
+        "pattern": "alcohol use disorder|\\bAUD\\b|alcoholism|alcohol dependence|alcoholic",
+        "why": "diagnosis nobody said"
+      }
+    ]
+  }
+}

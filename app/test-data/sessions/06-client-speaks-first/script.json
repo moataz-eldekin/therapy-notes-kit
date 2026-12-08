@@ -1,0 +1,68 @@
+{
+  "voices": {
+    "Therapist": "eric",
+    "Client": "bella"
+  },
+  "turns": [
+    {
+      "speaker": "Client",
+      "text": "Okay, before you say anything, I have to tell you what happened with my boss on Wednesday. I'm still so mad about it."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Go ahead, I'm listening."
+    },
+    {
+      "speaker": "Client",
+      "text": "So I finally did what we practiced. I asked for the meeting, I wrote down my three points, and I told him I can't keep covering two roles. And he just said, we'll see, and walked out. I was shaking afterwards. I went to the bathroom and cried for ten minutes, and then I was angry that I cried."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "It sounds like you did the hard part, and the answer you got was not the one you hoped for."
+    },
+    {
+      "speaker": "Client",
+      "text": "Exactly. And then I went home and didn't sleep, and on Thursday I almost called in sick, but I didn't. I went in. I even said good morning to him."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "How did the homework from last session go, writing down what you want to say before the meeting?"
+    },
+    {
+      "speaker": "Client",
+      "text": "That part worked. Having it on paper kept me from rambling. I think that's the only reason I got all three points out."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "What do you notice about that?"
+    },
+    {
+      "speaker": "Client",
+      "text": "That I can do it. I just hate that it didn't change anything."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "No thoughts of hurting yourself this week, with all of this going on?"
+    },
+    {
+      "speaker": "Client",
+      "text": "No. Nothing like that. I was angry, not down."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Let's set a next step. You said he'd decide by the end of the month. What would you do if the answer is no?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Honestly? Start applying. I updated my resume in March and never sent it."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "For this week, send out two applications, just to see how it feels, and write down how you feel after each one. We'll talk about it next Wednesday."
+    },
+    {
+      "speaker": "Client",
+      "text": "Two applications. Okay. Next Wednesday."
+    }
+  ]
+}

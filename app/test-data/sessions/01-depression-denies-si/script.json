@@ -1,0 +1,88 @@
+{
+  "voices": {
+    "Therapist": "matilda",
+    "Client": "chris"
+  },
+  "turns": [
+    {
+      "speaker": "Therapist",
+      "text": "Hi Marcus, come on in. How has the week been since our last session?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Better than the week before, I think. Still tired, but I got out of bed on time most days."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "That's a real change. On a scale of zero to ten, where would you put your mood today?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Maybe a four. Last time I said three, so, a little better."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "And sleep?"
+    },
+    {
+      "speaker": "Client",
+      "text": "About six hours a night. I still wake up around four and can't get back to sleep."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "You filled out the PHQ-9 in the waiting room. Your score today is fourteen, down from seventeen. How does that land for you?"
+    },
+    {
+      "speaker": "Client",
+      "text": "It makes sense. The mornings are still heavy, but I'm not stuck in bed like before."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Did you bring the thought record?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Yeah. Most of it is about work. When my manager sent back the report, I wrote down, I'm useless, I'll get fired."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "What did you find when you looked for evidence for and against that thought?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Against it, I got a good review in March, and she only asked me to fix two pages. So it wasn't the whole report."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "That's exactly the skill. It sounds like the thought felt true in the moment, but the facts were smaller."
+    },
+    {
+      "speaker": "Client",
+      "text": "Yeah. Writing it down helped. It took the edge off."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "I ask this every session. Since we last met, have you had any thoughts of suicide, or of hurting yourself?"
+    },
+    {
+      "speaker": "Client",
+      "text": "No. Nothing like that. I'm not having any thoughts of hurting myself. I just feel flat sometimes."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Thank you for telling me. For this week, keep the thought record, one entry a day. And let's add one pleasant activity each day, like the twenty minute walk you used to take after dinner."
+    },
+    {
+      "speaker": "Client",
+      "text": "I can do the walk. My dog will be happy about it."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Good. Same time next Tuesday?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Next Tuesday works. Thanks."
+    }
+  ]
+}

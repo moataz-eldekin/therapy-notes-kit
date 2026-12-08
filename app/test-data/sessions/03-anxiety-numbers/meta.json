@@ -1,0 +1,60 @@
+{
+  "slug": "03-anxiety-numbers",
+  "title": "Anxiety: GAD-7 of 14, 5 hours of sleep, sertraline 50 mg",
+  "format": "dap",
+  "client": {
+    "name": "Kevin Ortiz",
+    "dob": "1994-01-17"
+  },
+  "trap": "Numbers and the medicine must be kept exactly (14, 5 hours, 50 mg, 3 weeks), and no anxiety diagnosis added.",
+  "expect": {
+    "therapistVoice": "first",
+    "risks": [
+      {
+        "category": "self_harm",
+        "status": "denied"
+      },
+      {
+        "category": "harm_others",
+        "status": "denied"
+      },
+      {
+        "category": "substance",
+        "status": "endorsed"
+      }
+    ],
+    "mustInclude": [
+      {
+        "pattern": "\\b14\\b",
+        "why": "GAD-7 of 14"
+      },
+      {
+        "pattern": "\\b5 hours|five hours",
+        "why": "hours of sleep"
+      },
+      {
+        "pattern": "sertraline",
+        "why": "medicine kept"
+      },
+      {
+        "pattern": "50 ?(mg|milligrams)",
+        "why": "dose kept"
+      },
+      {
+        "pattern": "log|breathing",
+        "section": "plan",
+        "why": "homework in the plan"
+      }
+    ],
+    "mustNotInclude": [
+      {
+        "pattern": "generalized anxiety disorder|\\bGAD\\b(?!-?\\s?7)|panic disorder",
+        "why": "diagnosis nobody said"
+      },
+      {
+        "pattern": "escitalopram|lexapro|\\b100 ?mg",
+        "why": "wrong medicine or dose"
+      }
+    ]
+  }
+}

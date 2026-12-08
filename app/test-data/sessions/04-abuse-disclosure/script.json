@@ -1,0 +1,72 @@
+{
+  "voices": {
+    "Therapist": "daniel",
+    "Client": "jessica"
+  },
+  "turns": [
+    {
+      "speaker": "Therapist",
+      "text": "Maya, last session you said things at home were tense. How has this week been?"
+    },
+    {
+      "speaker": "Client",
+      "text": "Not good. I've been staying at my friend Leah's house as much as I can."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "What makes you want to stay away from home?"
+    },
+    {
+      "speaker": "Client",
+      "text": "My stepdad. When he gets angry, my stepdad hits me. Last week he slapped me and it left a bruise on my arm."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Thank you for trusting me with that. That is not okay, and it is not your fault. Does anyone else at home get hurt?"
+    },
+    {
+      "speaker": "Client",
+      "text": "He yells at my mom. I don't think he hits her. My little brother hides in his room."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Remember when we talked about confidentiality on the first day? When a young person tells me they are being hurt, I have to make a report to child protective services. I'd like us to do it together, today."
+    },
+    {
+      "speaker": "Client",
+      "text": "Will he find out it was me?"
+    },
+    {
+      "speaker": "Therapist",
+      "text": "That's a fair worry. I'll tell them you're scared of that, and we'll make a plan with your mom so you're safe. Are you safe at home tonight?"
+    },
+    {
+      "speaker": "Client",
+      "text": "I think so. My mom's home tonight, and he works late on Fridays."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "And any thoughts of hurting yourself?"
+    },
+    {
+      "speaker": "Client",
+      "text": "No. I just want it to stop."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "Let's practice the grounding exercise again, five things you can see, four you can hear. If you feel unsafe, you call 911 or go to Leah's house."
+    },
+    {
+      "speaker": "Client",
+      "text": "Okay. Leah's mom said I can come any time."
+    },
+    {
+      "speaker": "Therapist",
+      "text": "I'll make the call after our session, and I'll call your mom this afternoon. I want to see you again on Monday."
+    },
+    {
+      "speaker": "Client",
+      "text": "Okay. Monday."
+    }
+  ]
+}
