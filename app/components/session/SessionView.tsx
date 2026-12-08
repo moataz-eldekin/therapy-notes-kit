@@ -137,7 +137,7 @@ export function SessionView({ initial, readOnly, format, rules }: { initial: The
           <div className="flex flex-col gap-2">
             <h1 className="font-serif text-[40px] leading-[1.1] tracking-[-0.03em]">{s.client.name}</h1>
             <p className="text-[16px] text-graphite">
-              {format.label} note · {s.provider.name}, {s.provider.credentials} · {formatDate(s.createdAt)}
+              {format.label} note · {s.provider.name}, {s.provider.credentials} · <time dateTime={s.createdAt} suppressHydrationWarning>{formatDate(s.createdAt)}</time>
             </p>
             <div className="flex flex-wrap items-center gap-2">
               <Badge tone={signed ? "fog" : "outline"}>{STATUS_LABELS[status]}</Badge>
@@ -327,7 +327,7 @@ export function SessionView({ initial, readOnly, format, rules }: { initial: The
                 <div className="flex flex-col gap-4 rounded-[16px] bg-cream p-5">
                   <p className="flex items-center gap-2 font-medium">
                     <Check aria-hidden className="h-5 w-5" strokeWidth={1.5} />
-                    Signed by {s.signed!.by} on {formatDate(s.signed!.at)} after reviewing {s.signed!.risksReviewed} risk item{s.signed!.risksReviewed === 1 ? "" : "s"}
+                    Signed by {s.signed!.by} on <time dateTime={s.signed!.at} suppressHydrationWarning>{formatDate(s.signed!.at)}</time> after reviewing {s.signed!.risksReviewed} risk item{s.signed!.risksReviewed === 1 ? "" : "s"}
                   </p>
                   <div className="flex flex-wrap gap-2">
                     <CopyButton text={noteAsText(draft.sections)} label="Copy for the EHR" />
